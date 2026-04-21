@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "conocer",
+      "count": 7
+    },
+    {
+      "value": "ir",
+      "count": 2
+    },
+    {
+      "value": "quieres",
+      "count": 2
+    },
+    {
+      "value": "servicios",
+      "count": 2
+    },
+    {
+      "value": "consultar",
+      "count": 1
+    },
+    {
+      "value": "descargar",
+      "count": 1
+    },
+    {
+      "value": "gestiona",
+      "count": 1
+    },
+    {
+      "value": "conoce",
+      "count": 1
+    },
+    {
+      "value": "centro",
+      "count": 1
+    },
+    {
+      "value": "canales",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "conocer más",
+      "count": 7
+    },
+    {
+      "value": "¿quieres contratar?",
+      "count": 2
+    },
+    {
+      "value": "consultar información",
+      "count": 1
+    },
+    {
+      "value": "ir a recargar",
+      "count": 1
+    },
+    {
+      "value": "ir a pagar",
+      "count": 1
+    },
+    {
+      "value": "descargar la app",
+      "count": 1
+    },
+    {
+      "value": "gestiona tu internet fibra\n\nrevisa recomendaciones para tu conexión.",
+      "count": 1
+    },
+    {
+      "value": "conoce tu servicio móvil\n\nexplora consejos para tener la mejor experiencia.",
+      "count": 1
+    },
+    {
+      "value": "centro de ayuda\n\nexplora las preguntas frecuentes.",
+      "count": 1
+    },
+    {
+      "value": "canales de atención\n\nconoce cómo contactarnos para brindarte asistencia.",
+      "count": 1
+    },
+    {
+      "value": "ayuda",
+      "count": 1
+    },
+    {
+      "value": "servicios hogar",
+      "count": 1
+    },
+    {
+      "value": "puede interesarte",
+      "count": 1
+    },
+    {
+      "value": "servicios móviles",
+      "count": 1
+    },
+    {
+      "value": "equipos y accesorios",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Aprovecha dctos. por pocos días",
+    "+Entel",
+    "PVC Roaming",
+    "Recargas",
+    "Pago fácil",
+    "Aprovecha dctos. por pocos días",
+    "+Entel",
+    "PVC Roaming",
+    "Recargas",
+    "Pago fácil"
+  ],
+  "stats": {
+    "buttons": 26,
+    "headings": 23
+  }
+}

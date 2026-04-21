@@ -1,0 +1,1649 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 4034,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0c0c0c",
+        "rgb": {
+          "r": 12,
+          "g": 12,
+          "b": 12,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 5
+        },
+        "count": 3639,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 887,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#002eff",
+        "rgb": {
+          "r": 0,
+          "g": 46,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 229,
+          "s": 100,
+          "l": 50
+        },
+        "count": 675,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 434,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f3f5ff",
+        "rgb": {
+          "r": 243,
+          "g": 245,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 230,
+          "s": 100,
+          "l": 98
+        },
+        "count": 126,
+        "contexts": [
+          "background",
+          "border",
+          "text"
+        ]
+      },
+      {
+        "hex": "#a4a4a6",
+        "rgb": {
+          "r": 164,
+          "g": 164,
+          "b": 166,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 1,
+          "l": 65
+        },
+        "count": 95,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#66686c",
+        "rgb": {
+          "r": 102,
+          "g": 104,
+          "b": 108,
+          "a": 1
+        },
+        "hsl": {
+          "h": 220,
+          "s": 3,
+          "l": 41
+        },
+        "count": 82,
+        "contexts": [
+          "border",
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#007aff",
+        "rgb": {
+          "r": 0,
+          "g": 122,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 211,
+          "s": 100,
+          "l": 50
+        },
+        "count": 72,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#d7d7d7",
+        "rgb": {
+          "r": 215,
+          "g": 215,
+          "b": 215,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 84
+        },
+        "count": 69,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#e9e9e9",
+        "rgb": {
+          "r": 233,
+          "g": 233,
+          "b": 233,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 91
+        },
+        "count": 52,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#42e8b4",
+        "rgb": {
+          "r": 66,
+          "g": 232,
+          "b": 180,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 78,
+          "l": 58
+        },
+        "count": 33,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff9e80",
+        "rgb": {
+          "r": 255,
+          "g": 158,
+          "b": 128,
+          "a": 1
+        },
+        "hsl": {
+          "h": 14,
+          "s": 100,
+          "l": 75
+        },
+        "count": 16,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffcfbf",
+        "rgb": {
+          "r": 255,
+          "g": 207,
+          "b": 191,
+          "a": 1
+        },
+        "hsl": {
+          "h": 15,
+          "s": 100,
+          "l": 87
+        },
+        "count": 12,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ff3d00",
+        "rgb": {
+          "r": 255,
+          "g": 61,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 14,
+          "s": 100,
+          "l": 50
+        },
+        "count": 12,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#a0f3d9",
+        "rgb": {
+          "r": 160,
+          "g": 243,
+          "b": 217,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 78,
+          "l": 79
+        },
+        "count": 5,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#353444",
+        "rgb": {
+          "r": 53,
+          "g": 52,
+          "b": 68,
+          "a": 1
+        },
+        "hsl": {
+          "h": 244,
+          "s": 13,
+          "l": 24
+        },
+        "count": 4,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#d0f9ec",
+        "rgb": {
+          "r": 208,
+          "g": 249,
+          "b": 236,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 77,
+          "l": 90
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#31ae87",
+        "rgb": {
+          "r": 49,
+          "g": 174,
+          "b": 135,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 56,
+          "l": 44
+        },
+        "count": 3,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#00bb2d",
+        "rgb": {
+          "r": 0,
+          "g": 187,
+          "b": 45,
+          "a": 1
+        },
+        "hsl": {
+          "h": 134,
+          "s": 100,
+          "l": 37
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#276787",
+        "rgb": {
+          "r": 39,
+          "g": 103,
+          "b": 135,
+          "a": 1
+        },
+        "hsl": {
+          "h": 200,
+          "s": 55,
+          "l": 34
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#7c949c",
+        "rgb": {
+          "r": 124,
+          "g": 148,
+          "b": 156,
+          "a": 1
+        },
+        "hsl": {
+          "h": 195,
+          "s": 14,
+          "l": 55
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#d2bda7",
+        "rgb": {
+          "r": 210,
+          "g": 189,
+          "b": 167,
+          "a": 1
+        },
+        "hsl": {
+          "h": 31,
+          "s": 32,
+          "l": 74
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 137
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 137,
+        "w": 1280,
+        "h": 6608
+      },
+      "heading": "Aprovecha dctos. por pocos días",
+      "buttonCount": 18,
+      "cardCount": 35,
+      "className": null
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 137,
+        "w": 1280,
+        "h": 488
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "carrusel-entel pt-md-3 pb-md-4 vwo-hero-style"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 625,
+        "w": 1280,
+        "h": 90
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 715,
+        "w": 1280,
+        "h": 790
+      },
+      "heading": "Aprovecha dctos. por pocos días",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "mundo-entel"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "backgroud-section-personalizado py-5 d-none"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 70,
+        "y": 1529,
+        "w": 1140,
+        "h": 520
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "mt-4 container"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 70,
+        "y": 2073,
+        "w": 1140,
+        "h": 526
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "productos-destacados container my-4"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2623,
+        "w": 1280,
+        "h": 799
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3422,
+        "w": 1280,
+        "h": 476
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "banner-banner-entretenimiento-home"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3898,
+        "w": 1280,
+        "h": 574
+      },
+      "heading": "+Entel",
+      "buttonCount": 7,
+      "cardCount": 14,
+      "className": "vive-digitalizacion py-5"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4472,
+        "w": 1280,
+        "h": 713
+      },
+      "heading": "Bloquea el spam\ndesde tu App Entel",
+      "buttonCount": 4,
+      "cardCount": 6,
+      "className": "cards-contextual lazy-bg loaded plandeapoyo"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5185,
+        "w": 1280,
+        "h": 324
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "resolver-dudas pb-5"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5509,
+        "w": 1280,
+        "h": 660
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "card-ott mb-3 mb-md-5"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6217,
+        "w": 1280,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6217,
+        "w": 1280,
+        "h": 528
+      },
+      "heading": "Contigo en todas: descubre nuestros planes y servicios",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "py-3"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6745,
+        "w": 1280,
+        "h": 910
+      },
+      "heading": null,
+      "buttonCount": 7,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 6745,
+        "w": 1280,
+        "h": 910
+      },
+      "heading": null,
+      "buttonCount": 7,
+      "cardCount": 0,
+      "className": "eds-footer"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Configurar cookies:",
+      "buttonCount": 4,
+      "cardCount": 4,
+      "className": "ot-sdk-row ot-cat-grp"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Lista de cookies",
+      "buttonCount": 5,
+      "cardCount": 0,
+      "className": "ot-hide ot-hosts-ui ot-pc-scrollbar ot-enbl-chr"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ot-host-cnt ot-pc-scrollbar"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "card",
+      "structuralHash": "eds-card-general>div",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(12, 12, 12)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "12px",
+            "border": "1px solid rgb(233, 233, 233)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>eds-icons",
+      "instanceCount": 11,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 46, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "100px",
+            "border": "0px none rgb(0, 46, 255)",
+            "fontSize": "16px",
+            "fontWeight": "600"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "section>eds-banner-digitalizacion>script",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "16px 0px 64px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "swiper-container>swiper-slide>swiper-slide>swiper-slide>swiper-slide",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "6px 0px 20px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(12, 12, 12)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "12px",
+            "border": "1px solid rgb(233, 233, 233)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(12, 12, 12)",
+            "padding": "16px 16px 16px 16px",
+            "borderRadius": "12px",
+            "border": "1px solid rgb(164, 164, 166)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "section>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>eds-icons>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(66, 232, 180)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "12px 24px 12px 12px",
+            "borderRadius": "100px",
+            "border": "0px outset rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(12, 12, 12)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(12, 12, 12)",
+            "fontSize": "16px",
+            "fontWeight": "600"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 9,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(0, 46, 255)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px outset rgb(0, 0, 0)",
+            "fontSize": "24px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(66, 232, 180)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "2px",
+            "border": "0px none rgb(66, 232, 180)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(66, 232, 180)",
+            "color": "rgb(25, 25, 25)",
+            "padding": "12px 10px 12px 10px",
+            "borderRadius": "20px",
+            "border": "1px solid rgb(66, 232, 180)",
+            "fontSize": "16px",
+            "fontWeight": "600"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": [
+      {
+        "fg": "#a4a4a6",
+        "bg": "#e9e9e9",
+        "ratio": 2.05,
+        "rule": "AA-normal",
+        "suggestion": {
+          "replace": "fg",
+          "color": "#000000",
+          "newRatio": 17.3
+        }
+      },
+      {
+        "fg": "#a4a4a6",
+        "bg": "#f7f7f7",
+        "ratio": 2.32,
+        "rule": "AA-normal",
+        "suggestion": {
+          "replace": "fg",
+          "color": "#000000",
+          "newRatio": 19.6
+        }
+      }
+    ]
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 392,
+        "usedBytes": 333,
+        "unusedBytes": 59,
+        "unusedPercent": 15
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 53,
+        "usedBytes": 50,
+        "unusedBytes": 3,
+        "unusedPercent": 6
+      },
+      {
+        "url": "https://entel.cdn.modyo.com/libraries/v1.5.8.1/src/components/lit-components/skeletons/css/style.css",
+        "totalBytes": 91318,
+        "usedBytes": 150,
+        "unusedBytes": 91168,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 569,
+        "usedBytes": 238,
+        "unusedBytes": 331,
+        "unusedPercent": 58
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 431,
+        "usedBytes": 173,
+        "unusedBytes": 258,
+        "unusedPercent": 60
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 561,
+        "usedBytes": 436,
+        "unusedBytes": 125,
+        "unusedPercent": 22
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 3752,
+        "usedBytes": 1177,
+        "unusedBytes": 2575,
+        "unusedPercent": 69
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 1441,
+        "usedBytes": 1047,
+        "unusedBytes": 394,
+        "unusedPercent": 27
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 7535,
+        "usedBytes": 2567,
+        "unusedBytes": 4968,
+        "unusedPercent": 66
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 121,
+        "usedBytes": 60,
+        "unusedBytes": 61,
+        "unusedPercent": 50
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 124,
+        "usedBytes": 63,
+        "unusedBytes": 61,
+        "unusedPercent": 49
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 182,
+        "usedBytes": 0,
+        "unusedBytes": 182,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 62,
+        "usedBytes": 0,
+        "unusedBytes": 62,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 179,
+        "usedBytes": 0,
+        "unusedBytes": 179,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://entel.cdn.modyo.com/libraries/v1.5.8.1/src/ads-components/css/main.css",
+        "totalBytes": 87835,
+        "usedBytes": 23963,
+        "unusedBytes": 63872,
+        "unusedPercent": 73
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 79,
+        "usedBytes": 72,
+        "unusedBytes": 7,
+        "unusedPercent": 9
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 79,
+        "usedBytes": 0,
+        "unusedBytes": 79,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 79,
+        "usedBytes": 0,
+        "unusedBytes": 79,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 79,
+        "usedBytes": 0,
+        "unusedBytes": 79,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 4228,
+        "usedBytes": 597,
+        "unusedBytes": 3631,
+        "unusedPercent": 86
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 53,
+        "usedBytes": 40,
+        "unusedBytes": 13,
+        "unusedPercent": 25
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 966,
+        "usedBytes": 0,
+        "unusedBytes": 966,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 742,
+        "usedBytes": 594,
+        "unusedBytes": 148,
+        "unusedPercent": 20
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 60,
+        "usedBytes": 55,
+        "unusedBytes": 5,
+        "unusedPercent": 8
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap",
+        "totalBytes": 25041,
+        "usedBytes": 0,
+        "unusedBytes": 25041,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://entel.cdn.modyo.com/libraries/v1.5.8.1/src/css/main.css",
+        "totalBytes": 895604,
+        "usedBytes": 33008,
+        "unusedBytes": 862596,
+        "unusedPercent": 96
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 20,
+        "usedBytes": 0,
+        "unusedBytes": 20,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 138,
+        "usedBytes": 119,
+        "unusedBytes": 19,
+        "unusedPercent": 14
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 68,
+        "usedBytes": 64,
+        "unusedBytes": 4,
+        "unusedPercent": 6
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 1061,
+        "usedBytes": 221,
+        "unusedBytes": 840,
+        "unusedPercent": 79
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 56,
+        "usedBytes": 50,
+        "unusedBytes": 6,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 556,
+        "usedBytes": 549,
+        "unusedBytes": 7,
+        "unusedPercent": 1
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 175,
+        "usedBytes": 148,
+        "unusedBytes": 27,
+        "unusedPercent": 15
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 197,
+        "usedBytes": 176,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 178,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 178,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 200,
+        "usedBytes": 179,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 211,
+        "usedBytes": 190,
+        "unusedBytes": 21,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 178,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 200,
+        "usedBytes": 179,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 198,
+        "usedBytes": 177,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 196,
+        "usedBytes": 175,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 200,
+        "usedBytes": 179,
+        "unusedBytes": 21,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 158,
+        "usedBytes": 139,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 158,
+        "usedBytes": 139,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 200,
+        "usedBytes": 0,
+        "unusedBytes": 200,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 165,
+        "usedBytes": 146,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 160,
+        "usedBytes": 141,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 148,
+        "usedBytes": 0,
+        "unusedBytes": 148,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 196,
+        "usedBytes": 0,
+        "unusedBytes": 196,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 147,
+        "usedBytes": 0,
+        "unusedBytes": 147,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 0,
+        "unusedBytes": 199,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 164,
+        "usedBytes": 145,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 0,
+        "unusedBytes": 199,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 198,
+        "usedBytes": 0,
+        "unusedBytes": 198,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 166,
+        "usedBytes": 147,
+        "unusedBytes": 19,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 162,
+        "usedBytes": 143,
+        "unusedBytes": 19,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 153,
+        "usedBytes": 0,
+        "unusedBytes": 153,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 166,
+        "usedBytes": 147,
+        "unusedBytes": 19,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.entel.cl/",
+        "totalBytes": 199,
+        "usedBytes": 0,
+        "unusedBytes": 199,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/styles__ltr.css",
+        "totalBytes": 83366,
+        "usedBytes": 3029,
+        "unusedBytes": 80337,
+        "unusedPercent": 96
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcnDzAmAAAAALdKeZqdOXaWKMt7S4kJVKp0r1xW&co=aHR0cHM6Ly93d3cuZW50ZWwuY2w6NDQz&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=invisible&anchor-ms=20000&execute-ms=30000&cb=buxo5u6c9f0y",
+        "totalBytes": 16160,
+        "usedBytes": 0,
+        "unusedBytes": 16160,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/styles__ltr.css",
+        "totalBytes": 83366,
+        "usedBytes": 3029,
+        "unusedBytes": 80337,
+        "unusedPercent": 96
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcnDzAmAAAAALdKeZqdOXaWKMt7S4kJVKp0r1xW&co=aHR0cHM6Ly93d3cuZW50ZWwuY2w6NDQz&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=invisible&anchor-ms=20000&execute-ms=30000&cb=oaxtuc7blp50",
+        "totalBytes": 16160,
+        "usedBytes": 0,
+        "unusedBytes": 16160,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 1329898,
+    "usedBytes": 76668,
+    "unusedBytes": 1253230,
+    "unusedPercent": 94,
+    "importantCount": 2243,
+    "duplicates": 28118,
+    "vendorPrefixes": {
+      "webkit": 454,
+      "moz": 20,
+      "ms": 14,
+      "o": 0
+    },
+    "keyframes": [
+      {
+        "name": "loading",
+        "steps": 2
+      },
+      {
+        "name": "slide",
+        "steps": 2
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        9,
+        10
+      ],
+      "average": [
+        0.01,
+        1.88,
+        0.71
+      ],
+      "count": 9429
+    },
+    "issues": [
+      "2243 !important rules",
+      "28118 duplicate declarations",
+      "94% unused CSS"
+    ]
+  }
+}
